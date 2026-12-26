@@ -32,9 +32,18 @@ The objective is to document tested functionality, identify unexpected behavior,
 
 ## Reports
 
-Detailed reports and supporting test documentation will be organized in this repository.
+### Final Report
 
-## Important Testing Scope
+- [Final Test Report — Word](Operation_Litecoin_Final_Test_Report.docx)
+- [Final Test Report — Markdown](Operation_Litecoin_Final_Test_Report.md)
+
+### Sequential Testing Reports
+
+- [v1 — Initial Testing Report](Litecoin_Operation_Litecoin_Test_Report_v1.docx)
+- [v1 — Markdown](Litecoin_Operation_Litecoin_Test_Report_v1.md)
+- [v2 — Supplementary Testing Report](Litecoin_Operation_Litecoin_Test_Report_v2_Supplement.docx)
+- [v2 — Markdown](Litecoin_Operation_Litecoin_Test_Report_v2_Supplement.md)
+- [v3–v6 — Progress Reports](Progress-Reports/)
 
 All transaction-level experiments documented here were conducted on a local Regtest environment.
 
